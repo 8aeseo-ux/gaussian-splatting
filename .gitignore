@@ -1,0 +1,24 @@
+.DS_Store
+work/
+outputs/img_0549_gsplat_results_quick_unzipped/
+outputs/img_1814_gaussian_preview_viewer.html
+
+# Large generated reconstruction and media artifacts.
+*.ckpt
+*.mov
+*.MOV
+*.mp4
+*.ply
+*.pt
+*.splat
+*.webm
+*.zip
+
+# Generated image/contact-sheet artifacts.
+*.jpeg
+*.jpg
+*.png
+
+# Python cache files.
+__pycache__/
+*.pyc
